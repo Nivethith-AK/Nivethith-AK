@@ -368,22 +368,6 @@ Focused on applying data science techniques to real-world datasets and applicati
 
 ---
 
-# GitHub Statistics
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Nivethith-AK&show_icons=true&include_all_commits=true&count_private=true&rank_icon=github&theme=transparent&hide_border=true" width="49%" alt="GitHub Statistics">
-
-<img src="https://streak-stats.demolab.com?user=Nivethith-AK&theme=transparent&hide_border=true" width="49%" alt="GitHub Streak">
-
-<br><br>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Nivethith-AK&bg_color=00000000&color=38bdf8&line=38bdf8&point=ffffff&area=true&hide_border=true" width="98%" alt="GitHub Contribution Graph">
-
-</div>
-
----
-
 # Career Direction
 
 I'm working toward becoming an **AI Solutions Architect** with strong capabilities across software engineering, artificial intelligence, data science, cloud technologies, and product development.
@@ -439,7 +423,7 @@ If you're building something interesting with **AI, data, software, automation, 
 <img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
 </a>
 
-<a href="mailto:niknive7@gmail.com">
+<a href="mailto:nivethith.16@gmail.com">
 <img src="https://img.shields.io/badge/Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
 </a>
 
